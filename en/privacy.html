@@ -22,8 +22,9 @@
 
   <h2>Data we collect</h2>
   <ul>
-    <li>Your phone number: to sign you in with a verification code sent by SMS.</li>
-    <li>Your email (if you sign in by email; we verify it with a code), or your email and name from your Google account (if you sign in with Google). You must verify a phone number before posting or contacting others.</li>
+    <li>Your email for signing in (we verify it with a code), or your email and name from your Google account (if you sign in with Google).</li>
+    <li>Your phone number: you enter it once before posting, requesting a technician or contacting others, so the other party can reach you. We do not currently check who owns the number, and we may ask you to verify it with an SMS code before requesting a technician.</li>
+    <li>A limited log to prevent abuse: when you change your number, and which advertisers' numbers you viewed, to apply daily limits. Users cannot see it.</li>
     <li>What you post: ads and their photos, service requests (description and address), offers, messages, ratings and reports.</li>
     <li>Technician profile (if you register as one): name, city, bio and services.</li>
     <li>Shop or company details (if you register one): name, type, commercial registration number, logo, shop photos, address, opening hours, contact details, products and offers.</li>
@@ -35,10 +36,10 @@
   <p>We do not track your location or read it in the background or in any other case, we do not collect your contacts, and we do not use advertising trackers.</p>
   <h2>Who sees your data</h2>
   <ul>
-    <li>Ads: all app users. The advertiser's phone number is shown only to signed-in users with a verified number.</li>
+    <li>Ads: all app users. The advertiser's phone number is shown only to signed-in users who have added their own number and tap "Show advertiser's number", with a daily limit.</li>
     <li>Shop or company page: all users, including the photos, location, hours and contact details the owner entered.</li>
     <li>Service request: technicians registered for that service see the description and address so they can send offers.</li>
-    <li>Customer's number: only the technician whose offer the customer accepts.</li>
+    <li>Customer's number: only the technician whose offer the customer accepts, who also sees if the number is unverified. If the technician reports it as wrong, the admin team sees it to correct it.</li>
     <li>Technician's name and number: the customer who received their offer.</li>
     <li>Chat: only the customer and the chosen technician.</li>
     <li>Technician profile and ratings: visible to users. A rating does not show who wrote it.</li>
@@ -52,8 +53,8 @@
   <ul>
     <li>Supabase: database and image hosting, and sign-in.</li>
     <li>Google: sign-in with a Google account (if you choose it).</li>
-    <li>Firebase by Google: sending the verification code to your number (Firebase Authentication) and delivering notifications (Firebase Cloud Messaging).</li>
-    <li>An email provider: sending the verification code to your email (if you sign in by email).</li>
+    <li>Firebase by Google: delivering notifications (Firebase Cloud Messaging), and sending a verification code to your number if verification is requested (Firebase Authentication).</li>
+    <li>An email provider: sending the sign-in code to your email (if you sign in by email).</li>
     <li>Google Maps: opens when you tap a shop's location, under Google's own policy.</li>
     <li>Google Play, the App Store and RevenueCat: managing subscriptions and payments.</li>
   </ul>
